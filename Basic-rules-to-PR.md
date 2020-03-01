@@ -12,4 +12,4 @@ Name your task like this: `MEOW-${number}` === `MEOW-1337`
 
 ***
 
-And create PR to dev! Great job!
+And create PR to `dev` branch! Great job!
