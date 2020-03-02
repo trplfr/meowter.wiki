@@ -8,7 +8,7 @@ Name your branch like this:
 2. fix ? `fix/${description_of_your_task}` === `fix/blinking_text`
 
 ### Task name
-Name your task like this: `MEOW-${number}` === `MEOW-1337: feature/refresh_token`
+Name your task like this: `MEOW-${number}: feature/${description_of_your_task}` === `MEOW-1337: feature/refresh_token`
 
 ### Commit example
 If you work on some task, use its name in commit like this:
