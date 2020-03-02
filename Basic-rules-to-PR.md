@@ -4,11 +4,15 @@
 
 ### Branch name
 Name your branch like this: 
-1. feature ? `feature/${name_of_your_task}` === `feature/authorization`
-2. fix ? `fix/${name_of_your_task}` === `fix/blinking_text`
+1. feature ? `feature/${description_of_your_task}` === `feature/authorization`
+2. fix ? `fix/${description_of_your_task}` === `fix/blinking_text`
 
 ### Task name
 Name your task like this: `MEOW-${number}` === `MEOW-1337`
+
+### Commit example
+If you work on some task, use its name in commit like this:
+`[MEOW-1337]: interceptors updated`
 
 ***
 
